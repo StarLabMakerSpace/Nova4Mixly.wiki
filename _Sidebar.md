@@ -35,4 +35,5 @@
 [2.16 Nova 蓝牙](https://github.com/StarLabMakeSpace/Nova4Mixly/wiki/Nova-%E8%93%9D%E7%89%99)
 
 [2.17 Nova 舵机](https://github.com/StarLabMakeSpace/Nova4Mixly/wiki/Nova-%E8%88%B5%E6%9C%BA)
+
 [2.18 Nova 直流电机](https://github.com/StarLabMakeSpace/Nova4Mixly/wiki/Nova-%E7%9B%B4%E6%B5%81%E7%94%B5%E6%9C%BA)
