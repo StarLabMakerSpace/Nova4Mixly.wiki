@@ -14,7 +14,7 @@ Nova的防呆接口，傻瓜接线，按压式拼插最适合于开发课程和�
 
 微信公众号
 
-![image](https://raw.githubusercontent.com/xbed/mixly_arduino/master/mixly_arduino/blockly/media/StarLab WeChat.jpg)
+![image](https://github.com/StarLabMakeSpace/Nova4Mixly/blob/master/blockly/media/nova/StarLab%20WeChat.jpg)
 
 ##Mixly
 ![image](https://raw.githubusercontent.com/xbed/mixly_arduino/master/mixly_arduino/blockly/media/demo.png)
