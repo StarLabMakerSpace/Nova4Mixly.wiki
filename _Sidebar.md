@@ -6,19 +6,19 @@
 
 [1.4 Mixly Math/数学]()
 
-[1.3 Mixly Text/文本]()
+[1.5 Mixly Text/文本]()
 
-[1.3 Mixly Lists/数组]()
+[1.6 Mixly Lists/数组]()
 
-[1.3 Mixly Logic/逻辑]()
+[1.7 Mixly Logic/逻辑]()
 
-[1.3 Mixly Communicate/通讯]()
+[1.8 Mixly Communicate/通讯]()
 
-[1.3 Mixly Storage/存储]()
+[1.9 Mixly Storage/存储]()
 
-[1.3 Mixly Variables/变量]()
+[1.10 Mixly Variables/变量]()
 
-[1.3 Mixly Functions/函数]()
+[1.11 Mixly Functions/函数]()
 
 [2.1 Nova Nduino/主控板](https://github.com/StarLabMakeSpace/Nova4Mixly/wiki/Nova-%E4%B8%BB%E6%8E%A7%E6%9D%BF)
 
@@ -55,3 +55,18 @@
 [2.17 Nova Servo/舵机](https://github.com/StarLabMakeSpace/Nova4Mixly/wiki/Nova-%E8%88%B5%E6%9C%BA)
 
 [2.18 Nova DC Motor/直流电机](https://github.com/StarLabMakeSpace/Nova4Mixly/wiki/Nova-%E7%9B%B4%E6%B5%81%E7%94%B5%E6%9C%BA)
+
+[3.1 课程-点亮小灯]()
+
+[3.2 课程-呼吸灯]()
+
+[3.3 课程-交通灯]()
+
+[3.4 课程-按钮控制的小灯]()
+[3.4 课程-按钮控制的小灯]()
+[3.4 课程-按钮控制的小灯]()
+[3.4 课程-按钮控制的小灯]()
+[3.4 课程-按钮控制的小灯]()
+[3.4 课程-按钮控制的小灯]()
+[3.4 课程-按钮控制的小灯]()
+[3.4 课程-按钮控制的小灯]()
