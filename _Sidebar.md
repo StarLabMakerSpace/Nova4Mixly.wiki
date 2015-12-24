@@ -2,6 +2,24 @@
 
 [1.2 Mixly Basic Use/基本操作](https://github.com/StarLabMakeSpace/Nova4Mixly/wiki/Mixly-%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C)
 
+[1.3 Mixly Control/控制]()
+
+[1.4 Mixly Math/数学]()
+
+[1.3 Mixly Text/文本]()
+
+[1.3 Mixly Lists/数组]()
+
+[1.3 Mixly Logic/逻辑]()
+
+[1.3 Mixly Communicate/通讯]()
+
+[1.3 Mixly Storage/存储]()
+
+[1.3 Mixly Variables/变量]()
+
+[1.3 Mixly Functions/函数]()
+
 [2.1 Nova Nduino/主控板](https://github.com/StarLabMakeSpace/Nova4Mixly/wiki/Nova-%E4%B8%BB%E6%8E%A7%E6%9D%BF)
 
 [2.2 Nova LED](https://github.com/StarLabMakeSpace/Nova4Mixly/wiki/Nova-LED)
