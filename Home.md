@@ -10,7 +10,7 @@ Nova is an open source electronic building blocks，Cooperate with laser cutting
 
 * [Nova For Arduino Library](https://github.com/StarLabMakeSpace/Nova)
 
-* [Nova Boards HardWare Designe](https://github.com/StarLabMakeSpace/Nova)
+* [Nova Boards Hardware Design](https://github.com/StarLabMakeSpace/Nova)
 
 --------------------------------------------------------------------------------------------------------------------------
 
