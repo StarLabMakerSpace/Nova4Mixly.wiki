@@ -1,24 +1,24 @@
-[1.1 Mixly Install/安装](https://github.com/StarLabMakeSpace/Nova4Mixly/wiki/1.1-Mixly-%E5%AE%89%E8%A3%85)
+[1.1 Mixly Install/安装](https://github.com/StarLabMakeSpace/Nova4Mixly/wiki/1.1-Mixly-Install-%E5%AE%89%E8%A3%85)
 
-[1.2 Mixly Basic Use/基本操作](https://github.com/StarLabMakeSpace/Nova4Mixly/wiki/Mixly-%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C)
+[1.2 Mixly Basic Use/基本操作](https://github.com/StarLabMakeSpace/Nova4Mixly/wiki/1.2-Mixly-Basic-Use-%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C)
 
-[1.3 Mixly Control/控制]()
+[1.3 Mixly Control/控制](https://github.com/StarLabMakeSpace/Nova4Mixly/wiki/1.3-Mixly-Control-%E6%8E%A7%E5%88%B6)
 
-[1.4 Mixly Math/数学]()
+[1.4 Mixly Math/数学](https://github.com/StarLabMakeSpace/Nova4Mixly/wiki/1.4-Mixly-Math-%E6%95%B0%E5%AD%A6)
 
-[1.5 Mixly Text/文本]()
+[1.5 Mixly Text/文本](https://github.com/StarLabMakeSpace/Nova4Mixly/wiki/1.5-Mixly-Text-%E6%96%87%E6%9C%AC)
 
-[1.6 Mixly Lists/数组]()
+[1.6 Mixly Lists/数组](https://github.com/StarLabMakeSpace/Nova4Mixly/wiki/1.6-Mixly-Lists-%E6%95%B0%E7%BB%84)
 
-[1.7 Mixly Logic/逻辑]()
+[1.7 Mixly Logic/逻辑](https://github.com/StarLabMakeSpace/Nova4Mixly/wiki/1.7-Mixly-Logic-%E9%80%BB%E8%BE%91)
 
-[1.8 Mixly Communicate/通讯]()
+[1.8 Mixly Communicate/通讯](https://github.com/StarLabMakeSpace/Nova4Mixly/wiki/1.8-Mixly-Communicate-%E9%80%9A%E8%AE%AF)
 
-[1.9 Mixly Storage/存储]()
+[1.9 Mixly Storage/存储](https://github.com/StarLabMakeSpace/Nova4Mixly/wiki/1.9-Mixly-Storage-%E5%AD%98%E5%82%A8)
 
-[1.10 Mixly Variables/变量]()
+[1.10 Mixly Variables/变量](https://github.com/StarLabMakeSpace/Nova4Mixly/wiki/1.10-Mixly-Variables-%E5%8F%98%E9%87%8F)
 
-[1.11 Mixly Functions/函数]()
+[1.11 Mixly Functions/函数](https://github.com/StarLabMakeSpace/Nova4Mixly/wiki/1.11-Mixly-Functions-%E5%87%BD%E6%95%B0)
 
 [2.1 Nova Nduino/主控板](https://github.com/StarLabMakeSpace/Nova4Mixly/wiki/Nova-%E4%B8%BB%E6%8E%A7%E6%9D%BF)
 
