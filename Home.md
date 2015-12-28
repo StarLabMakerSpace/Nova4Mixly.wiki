@@ -10,7 +10,7 @@ Nova is an open source electronic building blocks，Cooperate with laser cutting
 
 * [Nova For Arduino Library](https://github.com/StarLabMakeSpace/Nova)
 
-* [Nova Boards Hardware Design](https://github.com/StarLabMakeSpace/Nova)
+* [Nova Boards Hardware Design](https://github.com/StarLabMakeSpace/NovaBoards)
 
 --------------------------------------------------------------------------------------------------------------------------
 
@@ -24,7 +24,9 @@ Nova的防呆接口，傻瓜接线，按压式拼插最适合于开发课程和�
 
 * [Nova Arduino 库](https://github.com/StarLabMakeSpace/Nova)
 
-* [Nova 电路设计](https://github.com/StarLabMakeSpace/Nova)
+* [Nova 电路设计](https://github.com/StarLabMakeSpace/NovaBoards)
+
+* QQ群  67721901
 
 * 微信公众号
 
