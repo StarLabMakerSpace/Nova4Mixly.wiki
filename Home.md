@@ -39,7 +39,7 @@ Mixly is visual programming editor for Arduino. Users can drag blocks together t
 
 * [Mixly official website](http://xbed.org/joomla/index.php)
 
-* [Download the latest version Mixly4Nova](http://pan.baidu.com/s/1mgYBDzU)
+* [Download the latest version Mixly4Nova](http://pan.baidu.com/s/1c1cACwg)
 
 * [Mixly source code](https://github.com/xbed/Mixly_Arduino)
 
@@ -49,6 +49,6 @@ Mixly 是北京师范大学教育学部创客教育实验室开发的一款图�
 
 * [Mixly 官网](http://xbed.org/joomla/index.php)
 
-* [Mixly4Nova 最新版本下载](http://pan.baidu.com/s/1mgYBDzU)
+* [Mixly4Nova 最新版本下载](http://pan.baidu.com/s/1c1cACwg)
 
 * [Mixly 源代码](https://github.com/xbed/Mixly_Arduino)
